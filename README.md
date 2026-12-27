@@ -252,3 +252,13 @@ This tool was tested on:
 - Python 3.13.3
 - TinyTeX 0.57
 - tlmgr 76773
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=abdxdev%2Fmarkdown-latex-pdf-builder&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=abdxdev/markdown-latex-pdf-builder&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=abdxdev/markdown-latex-pdf-builder&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=abdxdev/markdown-latex-pdf-builder&type=date&legend=top-left" />
+ </picture>
+</a>
